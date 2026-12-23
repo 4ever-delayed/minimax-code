@@ -18,7 +18,7 @@
   <a href="docs/README.md">Documentation</a> ·
   <a href="CONTRIBUTING.md">Contributing</a>
 </p>
-<p align="center"><strong>English</strong> · <a href="README_ZH.md">简体中文</a></p>
+<p align="center"><strong>English</strong> · <a href="README_ZH.md">简体中文</a> · <a href="README_KO.md">한국어</a></p>
 <p align="center">
   <a href="https://code.minimax.io/about"><img src="docs/assets/download.svg" alt="Download MiniMax Code: macOS, Windows, and CLI"></a>
   <a href="https://arxiv.org/abs/2612.13801"><img src="docs/assets/arxiv.svg" alt="arXiv: 2612.13801"></a>
